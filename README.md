@@ -9,6 +9,7 @@ A collection of Python Jupyter notebooks containing examples that use NumPy and 
 - `practise3.ipynb` - Exponential function plotting
 - `practise5.ipynb` - Sine function plotting
 - `practise6.ipynb` - Tangent function plotting
+- and more that I haven't posted
 
 ## Requirements
 
